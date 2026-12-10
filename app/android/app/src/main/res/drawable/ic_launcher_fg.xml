@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Alpha's mark: a gradient ring with an offset core, inside the adaptive-icon safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:pathData="M54,30a24,24 0 1,0 0,48a24,24 0 1,0 0,-48z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="30" android:startY="30" android:endX="78" android:endY="78">
+                <item android:offset="0" android:color="#8B5CF6" />
+                <item android:offset="1" android:color="#22D3EE" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#0B0D12" android:pathData="M58,38a14,14 0 1,0 0,28a14,14 0 1,0 0,-28z" />
+    <path android:fillColor="#E8EAF0" android:pathData="M58,47a5,5 0 1,0 0,10a5,5 0 1,0 0,-10z" />
+</vector>

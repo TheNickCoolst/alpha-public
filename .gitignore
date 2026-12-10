@@ -1,0 +1,11 @@
+.DS_Store
+*.apk
+node_modules/
+server/.env
+server/data/
+app/build/
+app/.dart_tool/
+app/android/.kotlin/
+app/android/build/
+app/android/local.properties
+app/.idea/
